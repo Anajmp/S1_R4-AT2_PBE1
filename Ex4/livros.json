@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "titulo": "Alice no País das Maravilhas",
+        "autor": "Lewis Carroll",
+        "ano": "2022-11-25"
+    },
+    {
+        "id":2,
+        "titulo": "O Senhor dos Anéis",
+        "autor": "J. R. R. Tolkien",
+        "ano": "2020-02-14"
+    },
+    {
+        "id":3,
+        "titulo": "O Hobbit",
+        "autor": "J. R. R. Tolkien",
+        "ano": "2011-11-15"
+    },
+    {
+        "id":4,
+        "titulo": "Ainda Estou Aqui",
+        "autor": "Marcelo Rubens paiva",
+        "ano": "2012-09-22"
+    },
+    {
+        "id":5,
+        "titulo": "Para todos garotos que querem ser heróis",
+        "autor": "Adriano da Silva",
+        "ano": "2019-10-29"
+    }
+]
